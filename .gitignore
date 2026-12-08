@@ -1,0 +1,29 @@
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Generated model files
+*.h5
+*.keras
+
+# Generated exports and plots
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# Local datasets (large/private files)
+datasets/*.csv
+!datasets/.gitkeep
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
